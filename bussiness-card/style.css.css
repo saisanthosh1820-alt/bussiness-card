@@ -1,0 +1,33 @@
+
+
+.body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+}
+
+.profile{
+    width: 140px;
+    height: 140px;
+}
+
+
+.card{
+    width: 400px;
+    margin :20px auto;
+    border: 1px dotted blue;
+    padding:20px;
+    display: flex;;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #62466b;
+    border-bottom: 6px solid #8c93a8;
+    color: #000000;
+    border-radius: 4px;
+
+}
+
+.dotted{
+    border: 1px dotted blue;
+
+    
+}
